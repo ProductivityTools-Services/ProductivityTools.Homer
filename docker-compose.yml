@@ -9,7 +9,7 @@ services:
     volumes:
       - ./Assets:/www/assets
     ports:
-      - 7000:8080
+      - 6001:8080
     user: 1000:1000 # default
     environment:
       - INIT_ASSETS=0 # default
