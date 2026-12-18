@@ -6,6 +6,7 @@ services:
     #To build from source, comment previous line and uncomment below
     #build: .
     container_name: pt.Homer
+    restart: unless-stopped
     volumes:
       - ./Assets:/www/assets
     ports:
